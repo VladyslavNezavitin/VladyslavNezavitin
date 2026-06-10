@@ -1,11 +1,16 @@
 # Vladyslav Nezavitin — Unity Developer
 ## Summary
-Unity Developer with 2 years of commercial experience primarily specializing in console development, scalable architectures, and performance optimization. 
+Hi! I'm a Unity Developer with 2+ years of commercial experience in building scalable game architectures, deep performance optimization, and cross-platform development (Mobile, PC, Consoles). Proven track record in memory management, rendering optimization (URP), and profiling for both low-end and high-end target devices.
 
-* **Tech Stack:** Unity (URP), VContainer (Zenject), R3 (UniRx), UniTask, Addressables, Git.
-* **Graphics & 3D:** Custom Shaders (HLSL, ShaderLab, Shader Graph), 3D Asset Pipeline (Blender, Substance Painter, Marmoset).
-* **Platforms:** PS4, PS5, Mobile
-* **Contacts:** vv.nezavitin@outlook.com | [LinkedIn](https://www.linkedin.com/in/vladyslav-nezavitin-954ab0411) | [Telegram](https://t.me/dscnull)
+**Core & Architecture:** Strong mastery of C#, Dependency Injection (VContainer, Zenject), asynchronous programming (UniTask), reactive architecture (R3/UniRx), and modular asset management (Addressables).
+
+**Performance & Optimization:** Comprehensive knowledge of Unity Profiler, Memory Profiler, reducing draw calls, texture budget management, and optimizing CPU/GPU bottlenecks for mobile and cross-platform titles.
+
+**Graphics & Technical Art:** Proficient in creating custom shaders (HLSL, Shader Graph, ShaderLab) and managing 3D asset pipelines (Blender, Substance Painter, Marmoset).
+
+**Platforms:** Mobile (iOS, Android), PC, Consoles (PS4, PS5).  
+
+**Contacts:** vv.nezavitin@outlook.com | [LinkedIn](https://www.linkedin.com/in/vladyslav-nezavitin-954ab0411) | [Telegram](https://t.me/dscnull)
 
 ---
 
